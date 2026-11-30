@@ -1,11 +1,11 @@
 {
- "reg006_rev": "93",
- "reg006_data": "26 novembre 2026",
+ "reg006_rev": "95",
+ "reg006_data": "30 novembre 2026",
  "n_docs": 609,
  "n_pdf": 609,
  "n_stampabili": 366,
  "n_prestazioni": 569,
- "build": "26/11/2026 07:15",
+ "build": "30/11/2026 22:43",
  "mancanti": [],
  "esclusi": [],
  "aree": [
